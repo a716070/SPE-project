@@ -1,0 +1,6 @@
+Function	Calls	Inclusive_ns	Exclusive_ns
+area	1	571	190
+length	4	672	482
+magnitude	4	190	190
+main	1	1562	510
+perimeter	1	481	190

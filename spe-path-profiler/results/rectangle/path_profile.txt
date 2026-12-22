@@ -1,0 +1,3 @@
+Path	Count
+main -> area -> length -> magnitude	2
+main -> perimeter -> length -> magnitude	2
