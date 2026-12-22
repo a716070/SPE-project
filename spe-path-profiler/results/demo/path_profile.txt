@@ -1,0 +1,7 @@
+Path	Count
+main -> cube	2
+main -> f1 -> cube	4
+main -> f1 -> square	4
+main -> f2 -> cube	4
+main -> f2 -> square	2
+main -> square	3

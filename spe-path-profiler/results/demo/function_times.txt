@@ -1,0 +1,6 @@
+Function	Calls	Inclusive_ns	Exclusive_ns
+cube	10	482	482
+f1	2	992	610
+f2	1	701	420
+main	1	3174	1211
+square	9	451	451

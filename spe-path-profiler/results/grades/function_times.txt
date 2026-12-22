@@ -1,0 +1,5 @@
+Function	Calls	Inclusive_ns	Exclusive_ns
+average	1	80	80
+countPassed	1	771	500
+isPass	5	271	271
+main	1	1252	401

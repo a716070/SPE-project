@@ -1,0 +1,3 @@
+Path	Count
+main -> average	1
+main -> countPassed -> isPass	5
