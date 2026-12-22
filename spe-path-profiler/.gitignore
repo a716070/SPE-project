@@ -1,0 +1,11 @@
+build/
+__pycache__/
+*.exe
+*.o
+/event_log.txt
+/path_profile.txt
+/function_times.txt
+/.vscode/
+/.idea/
+/numbers
+/grades
